@@ -1,5 +1,5 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -10,38 +10,55 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. Open Fusion 360, select New Design and click Create Sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+<img width="226" height="681" alt="Screenshot 2026-11-16 210606" src="https://github.com/user-attachments/assets/a5d30aa5-17c9-4e2d-9d12-692c9784c6dd" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Select the TOP (XY) plane as the sketch plane.
+3. Select Slot → Center to Center Slot, click the origin as the slot centre and draw a slot with 300 mm distance between the end centres and 120 mm width (R60 ends
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+<img width="272" height="468" alt="Screenshot 2026-11-16 205651" src="https://github.com/user-attachments/assets/fbb0d391-8c07-41ae-9683-71384298cc88" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+4. Select Circle → Center Diameter Circle and draw a Ø40 mm hole at the centre of each round end. Apply the Concentric constraint between each hole and its arc.
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+<img width="232" height="400" alt="Screenshot 2026-11-16 205709" src="https://github.com/user-attachments/assets/c099951c-4e02-412d-a649-5fb7a7891cfd" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+5. Use Sketch Dimension (D) to fix 300, 120 and Ø40 until all lines turn black, then click Finish Sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+<img width="180" height="140" alt="Screenshot 2026-11-16 205718" src="https://github.com/user-attachments/assets/acdc76e3-966b-4166-a37a-d79dff930934" />
 
-7.	Use extrude option to convert 3D model from sketch
+6. Select Extrude, pick the slot profile (holes stay empty), type 30 mm and press Enter to form the base flange plate.
+7.  Create a new sketch on the Front (XZ) plane.
+8. Draw a Ø220 mm circle at the origin and a horizontal Line along the X axis through its diameter.
+9.Use Trim (T) to remove the lower half of the circle, leaving a semicircle of R110 sitting on the base line. Click Finish Sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+<img width="212" height="267" alt="Screenshot 2026-11-16 205701" src="https://github.com/user-attachments/assets/73a66715-7eb4-44f2-b946-543ac0119b9d" />
 
+10. Select Extrude, pick the semicircle, choose the Symmetric option and enter 150 mm (75 mm each side) to form the arch.
+11. Create a new sketch on the Front (XZ) plane and draw a Center Rectangle 120 mm wide x 60 mm high sitting on the base line, centred on the origin. Click Finish Sketch.
+12. Select Extrude, pick the rectangle, set Operation: Cut and extent All (both directions) to cut the tunnel through the arch and the plate.
+13. Create a new sketch on the TOP (XY) plane and draw a Ø20 mm circle at the origin. Click Finish Sketch.
+14. Select Extrude, pick the Ø20 circle, set Operation: Cut and extrude 110 mm upward to make the hole through the top of the arch.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+<img width="226" height="681" alt="Screenshot 2026-11-16 210606" src="https://github.com/user-attachments/assets/d4c96e28-f6b0-47e6-b011-09064d0b5d50" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+15. Use Inspect → Measure to check 300, 150, 120, 110, 100, 30, Ø40 and Ø20 against the given projection.
+16.  Rotate to the isometric view, compare with the given drawing and save the model.
+17.   Go to File → New Drawing → From Design. Set Standard: ISO, Units: mm, Sheet: A3 and a suitable scale (e.g. 1:5), then click OK.
+18.   Place the Base View (Front), then add the Top, Right and Isometric views.
+19.  Add dimensions, centre marks and centrelines using the Dimension and Center Mark tools.
+
+20.Fill in the title block (name, date, experiment number) and export the drawing as PDF.
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+
+<img width="1013" height="728" alt="Screenshot 2026-11-17 065637" src="https://github.com/user-attachments/assets/4a9a5351-997b-4d60-bffd-8f674190db8a" />
+
 
 ## OUTPUT:
+
+<img width="915" height="616" alt="Screenshot 2026-11-17 065611" src="https://github.com/user-attachments/assets/65db72de-143b-49a5-a120-61303e085556" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
